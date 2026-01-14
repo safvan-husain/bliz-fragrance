@@ -1,0 +1,51 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Navbar from "../components/Navbar";
+import Hero from "../components/Hero";
+import TopCollection from "../components/TopCollection";
+import BrandStory from "../components/BrandStory";
+import ProductGrid from "../components/ProductGrid";
+import Testimonials from "../components/Testimonials";
+import Footer from "../components/Footer";
+---
+
+<Layout title="Coco Noir - Elegance in Every Drop">
+    <Navbar client:load />
+
+    <main>
+        <Hero client:load />
+
+        <TopCollection client:load />
+
+        <BrandStory client:load />
+
+        <ProductGrid client:load />
+
+        {/* Promotional Banner */}
+        <section class="relative h-[400px] overflow-hidden">
+            <img
+                src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&q=80&w=1600"
+                alt="Promotion"
+                class="w-full h-full object-cover"
+            />
+            <div
+                class="absolute inset-0 bg-black/40 flex items-center justify-center"
+            >
+                <div class="text-center text-white">
+                    <h2 class="text-4xl md:text-6xl font-serif mb-4">
+                        Timeless Luxury
+                    </h2>
+                    <button
+                        class="bg-white text-black px-10 py-3 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-zinc-200 transition-colors"
+                    >
+                        Discover More
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <Testimonials client:load />
+    </main>
+
+    <Footer client:load />
+</Layout>

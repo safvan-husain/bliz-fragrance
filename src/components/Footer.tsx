@@ -9,7 +9,7 @@ const Footer: React.FC = () => {
       {/* Background with Drama */}
       <div className="absolute bottom-0 left-0 w-full md:w-1/2 h-[500px] opacity-20 pointer-events-none">
         <img 
-          src="https://images.unsplash.com/photo-1512496011220-425109c32b1f?auto=format&fit=crop&q=80&w=600" 
+          src="https://images.unsplash.com/photo-1594035910387-fea47794261f" 
           alt="Atmospheric background" 
           className="w-full h-full object-cover grayscale"
         />

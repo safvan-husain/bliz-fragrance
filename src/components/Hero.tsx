@@ -8,7 +8,7 @@ const Hero: React.FC = () => {
       {/* Background Decor */}
       <div className="absolute top-0 right-0 w-full md:w-1/2 h-full">
         <img 
-          src="https://images.unsplash.com/photo-1541108564883-bde605797650?auto=format&fit=crop&q=80&w=1200" 
+          src="https://images.unsplash.com/photo-1594035910387-fea47794261f" 
           alt="Hands holding perfume" 
           className="w-full h-full object-cover opacity-60 mix-blend-lighten"
         />
@@ -33,7 +33,7 @@ const Hero: React.FC = () => {
         {/* Floating Product Card */}
         <div className="mt-20 p-4 glass rounded-2xl flex items-center space-x-6 w-fit animate-pulse-slow">
           <div className="w-16 h-20 bg-zinc-900 rounded-lg overflow-hidden">
-            <img src="https://images.unsplash.com/photo-1583467875263-d50dee373707?auto=format&fit=crop&q=80&w=200" alt="COCO NOIR" className="w-full h-full object-cover" />
+            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f" alt="COCO NOIR" className="w-full h-full object-cover" />
           </div>
           <div>
             <h4 className="font-bold tracking-widest text-sm mb-1 uppercase">COCO NOIR</h4>
